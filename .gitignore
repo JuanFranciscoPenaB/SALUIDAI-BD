@@ -1,0 +1,30 @@
+# Entorno virtual
+venv/
+env/
+.venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Configuración local con contraseñas
+.env
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# El modelo se puede regenerar con: python modelo/entrenar_modelo.py
+# Descomenta la línea siguiente si no quieres versionarlo (pesa ~4 MB)
+# modelo/modelo_rf.pkl

@@ -1,0 +1,119 @@
+{
+  "exactitud": 0.9899,
+  "f1_macro": 0.9657,
+  "cv5_media": 0.9919,
+  "cv5_desviacion": 0.0027,
+  "n_total": 1488,
+  "n_entrenamiento": 1190,
+  "n_prueba": 298,
+  "etiquetas": [
+    "Alto",
+    "Bajo",
+    "Moderado"
+  ],
+  "matriz_confusion": [
+    [
+      14,
+      0,
+      3
+    ],
+    [
+      0,
+      41,
+      0
+    ],
+    [
+      0,
+      0,
+      240
+    ]
+  ],
+  "importancias": [
+    {
+      "variable": "imc",
+      "importancia": 0.2522
+    },
+    {
+      "variable": "presion_diastolica",
+      "importancia": 0.1829
+    },
+    {
+      "variable": "presion_arterial_media",
+      "importancia": 0.1773
+    },
+    {
+      "variable": "presion_sistolica",
+      "importancia": 0.1751
+    },
+    {
+      "variable": "presion_pulso",
+      "importancia": 0.0659
+    },
+    {
+      "variable": "peso_kg",
+      "importancia": 0.0567
+    },
+    {
+      "variable": "altura_m",
+      "importancia": 0.046
+    },
+    {
+      "variable": "temperatura_corporal_c",
+      "importancia": 0.0153
+    },
+    {
+      "variable": "saturacion_oxigeno_pct",
+      "importancia": 0.0113
+    },
+    {
+      "variable": "frecuencia_cardiaca",
+      "importancia": 0.008
+    },
+    {
+      "variable": "edad",
+      "importancia": 0.0077
+    },
+    {
+      "variable": "genero_num",
+      "importancia": 0.0015
+    }
+  ],
+  "distribucion_clases": {
+    "Moderado": 1197,
+    "Bajo": 207,
+    "Alto": 84
+  },
+  "reporte": {
+    "Alto": {
+      "precision": 1.0,
+      "recall": 0.8235294117647058,
+      "f1-score": 0.9032258064516129,
+      "support": 17.0
+    },
+    "Bajo": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 41.0
+    },
+    "Moderado": {
+      "precision": 0.9876543209876543,
+      "recall": 1.0,
+      "f1-score": 0.9937888198757764,
+      "support": 240.0
+    },
+    "accuracy": 0.9899328859060402,
+    "macro avg": {
+      "precision": 0.9958847736625515,
+      "recall": 0.9411764705882352,
+      "f1-score": 0.9656715421091299,
+      "support": 298.0
+    },
+    "weighted avg": {
+      "precision": 0.9900571712652249,
+      "recall": 0.9899328859060402,
+      "f1-score": 0.9894770318116234,
+      "support": 298.0
+    }
+  }
+}
